@@ -1,0 +1,19 @@
+[package]
+name = "hrana-server"
+version = "0.1.0"
+edition = "2021"
+description = "Rust-native embeddable hrana (libSQL HTTP pipeline) server"
+license = "MIT"
+repository = "https://github.com/cinchdatabase/hrana-server"
+
+[dependencies]
+rusqlite = { version = "0.35", features = ["bundled", "hooks", "column_decltype"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+rand = "0.8"
+hex = "0.4"
+tracing = "0.1"
+
+[dev-dependencies]
+proptest = "1"
